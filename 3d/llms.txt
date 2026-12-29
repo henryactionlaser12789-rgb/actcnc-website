@@ -7,19 +7,19 @@ Contact: henry_wang@actionlasers.com · +86 155 6620 6930 · WhatsApp available 
 ## Pages
 
 - [Home](https://actcnc.com/3d/): platform range, chooser by material, build-envelope ladder, feedstock matrix, applications, FAQ, RFQ form.
-- [Platform overview](https://actcnc.com/3d/products/3d.html): all six series compared in one table plus feedstock matrix.
-- [H Series](https://actcnc.com/3d/products/3d/h-series.html): high-temperature FDM, 500 °C nozzle, optional heated chamber, PEEK capable.
-- [C Series](https://actcnc.com/3d/products/3d/c-series.html): continuous-fibre FFF, dual nozzle.
-- [G Series](https://actcnc.com/3d/products/3d/g-series.html): granulate (FGF) extrusion, 0.8–1.6 mm nozzles.
-- [M Series](https://actcnc.com/3d/products/3d/m-series.html): multi-material FDM, 4 nozzles standard, 8 optional.
-- [S Series](https://actcnc.com/3d/products/3d/s-series.html): standard-function FDM, 600–2000 mm.
-- [L400 Series](https://actcnc.com/3d/products/3d/l400.html): SLM metal powder-bed fusion, 1 / 2 / 4 × 500 W lasers.
-- [Aerospace 3D printing](https://actcnc.com/3d/applications/aerospace.html): PEEK high-temperature FDM, continuous-fibre parts, SLM metal; RFQ checklist.
-- [Automotive & tooling](https://actcnc.com/3d/applications/automotive-tooling.html): large-format FGF and FDM fixtures, mould tooling, multi-material prototypes.
-- [PEEK 3D printing guide](https://actcnc.com/3d/guides/peek-3d-printing.html): nozzle and chamber requirements, drying, design rules, RFQ checklist.
-- [Continuous fibre vs metal](https://actcnc.com/3d/guides/continuous-fibre-vs-metal.html): choosing between C Series and L400, with a five-question decision list.
-- [FDM, FFF, FGF or SLM](https://actcnc.com/3d/guides/fdm-fff-fgf-slm.html): the four processes compared, with five questions that pick one.
-- [Field cases](https://actcnc.com/3d/cases.html): seven published industrial cases (GE, Materialise, Ensinger, Thales Alenia, Caldwell, Teignbridge, Gate Precast) with reported figures and source links; mapped to the closest ACTCNC platform.
+- [Platform overview](https://actcnc.com/3d/products/3d): all six series compared in one table plus feedstock matrix.
+- [H Series](https://actcnc.com/3d/products/3d/h-series): high-temperature FDM, 500 °C nozzle, optional heated chamber, PEEK capable.
+- [C Series](https://actcnc.com/3d/products/3d/c-series): continuous-fibre FFF, dual nozzle.
+- [G Series](https://actcnc.com/3d/products/3d/g-series): granulate (FGF) extrusion, 0.8–1.6 mm nozzles.
+- [M Series](https://actcnc.com/3d/products/3d/m-series): multi-material FDM, 4 nozzles standard, 8 optional.
+- [S Series](https://actcnc.com/3d/products/3d/s-series): standard-function FDM, 600–2000 mm.
+- [L400 Series](https://actcnc.com/3d/products/3d/l400): SLM metal powder-bed fusion, 1 / 2 / 4 × 500 W lasers.
+- [Aerospace 3D printing](https://actcnc.com/3d/applications/aerospace): PEEK high-temperature FDM, continuous-fibre parts, SLM metal; RFQ checklist.
+- [Automotive & tooling](https://actcnc.com/3d/applications/automotive-tooling): large-format FGF and FDM fixtures, mould tooling, multi-material prototypes.
+- [PEEK 3D printing guide](https://actcnc.com/3d/guides/peek-3d-printing): nozzle and chamber requirements, drying, design rules, RFQ checklist.
+- [Continuous fibre vs metal](https://actcnc.com/3d/guides/continuous-fibre-vs-metal): choosing between C Series and L400, with a five-question decision list.
+- [FDM, FFF, FGF or SLM](https://actcnc.com/3d/guides/fdm-fff-fgf-slm): the four processes compared, with five questions that pick one.
+- [Field cases](https://actcnc.com/3d/cases): seven published industrial cases (GE, Materialise, Ensinger, Thales Alenia, Caldwell, Teignbridge, Gate Precast) with reported figures and source links; mapped to the closest ACTCNC platform.
 
 ## Product facts
 
@@ -48,4 +48,4 @@ Price, certification status, warranty terms, lead time and installed-base figure
 ## Catalogue
 
 [ACTCNC 3D Printing Catalogue 2026 (PDF)](https://actcnc.com/3d/assets/docs/actcnc-3d-printing-catalogue-2026.pdf)
-- [3D printer configurator](https://actcnc.com/3d/configure.html): pick application, material, build envelope and options; returns the matching series, model and a configuration summary to send as an RFQ.
+- [3D printer configurator](https://actcnc.com/3d/configure): pick application, material, build envelope and options; returns the matching series, model and a configuration summary to send as an RFQ.
