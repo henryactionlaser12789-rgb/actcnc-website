@@ -48,3 +48,4 @@ Price, certification status, warranty terms, lead time and installed-base figure
 ## Catalogue
 
 [ACTCNC 3D Printing Catalogue 2026 (PDF)](https://actcnc.com/3d/assets/docs/actcnc-3d-printing-catalogue-2026.pdf)
+- [3D printer configurator](https://actcnc.com/3d/configure.html): pick application, material, build envelope and options; returns the matching series, model and a configuration summary to send as an RFQ.
