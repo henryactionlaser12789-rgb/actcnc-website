@@ -1,52 +1,181 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://actcnc.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/h-series.jpg</image:loc>
+      <image:title>ACTCNC H Series — high-temperature FDM for PEEK</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/c-series.jpg</image:loc>
+      <image:title>ACTCNC C Series — continuous-fibre composite printing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/g-series.jpg</image:loc>
+      <image:title>ACTCNC G Series — pellet FGF printing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/m-series.jpg</image:loc>
+      <image:title>ACTCNC M Series — multi-material FDM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/s-series.jpg</image:loc>
+      <image:title>ACTCNC S Series — large-format FDM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/l400.jpg</image:loc>
+      <image:title>ACTCNC L400 Series — SLM metal powder-bed fusion</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/h-series.jpg</image:loc>
+      <image:title>ACTCNC H Series — high-temperature FDM for PEEK</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/c-series.jpg</image:loc>
+      <image:title>ACTCNC C Series — continuous-fibre composite printing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/g-series.jpg</image:loc>
+      <image:title>ACTCNC G Series — pellet FGF printing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/m-series.jpg</image:loc>
+      <image:title>ACTCNC M Series — multi-material FDM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/s-series.jpg</image:loc>
+      <image:title>ACTCNC S Series — large-format FDM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/l400.jpg</image:loc>
+      <image:title>ACTCNC L400 Series — SLM metal powder-bed fusion</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d/h-series</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/h-series.jpg</image:loc>
+      <image:title>ACTCNC H Series — high-temperature FDM for PEEK</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/h-01.jpg</image:loc>
+      <image:title>H Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/h-02.jpg</image:loc>
+      <image:title>H Series detail view</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d/c-series</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/c-series.jpg</image:loc>
+      <image:title>ACTCNC C Series — continuous-fibre composite printing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/c-01.jpg</image:loc>
+      <image:title>C Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/c-02.jpg</image:loc>
+      <image:title>C Series detail view</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d/g-series</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/g-series.jpg</image:loc>
+      <image:title>ACTCNC G Series — pellet FGF printing</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/g-01.jpg</image:loc>
+      <image:title>G Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/g-02.jpg</image:loc>
+      <image:title>G Series detail view</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d/m-series</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/m-series.jpg</image:loc>
+      <image:title>ACTCNC M Series — multi-material FDM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/m-01.jpg</image:loc>
+      <image:title>M Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/m-02.jpg</image:loc>
+      <image:title>M Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/m-03.jpg</image:loc>
+      <image:title>M Series detail view</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d/s-series</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/s-series.jpg</image:loc>
+      <image:title>ACTCNC S Series — large-format FDM</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/s-01.jpg</image:loc>
+      <image:title>S Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/s-02.jpg</image:loc>
+      <image:title>S Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/s-03.jpg</image:loc>
+      <image:title>S Series detail view</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/products/3d/l400</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/series/l400.jpg</image:loc>
+      <image:title>ACTCNC L400 Series — SLM metal powder-bed fusion</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/l400-01.jpg</image:loc>
+      <image:title>L400 Series detail view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://actcnc.com/assets/images/details/l400-02.jpg</image:loc>
+      <image:title>L400 Series detail view</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://actcnc.com/applications/aerospace</loc>
@@ -84,4 +213,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>`n    <loc>https://actcnc.com/configure</loc>`n    <lastmod>2026-12-30</lastmod>`n    <changefreq>monthly</changefreq>`n    <priority>0.9</priority>`n  </url>`n</urlset>
+  <url>
+    <loc>https://actcnc.com/configure</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>
